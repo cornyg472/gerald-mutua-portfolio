@@ -16,7 +16,7 @@ import {
   PROFILE_IMAGE,
 } from "../data/siteData";
 
-import Button from "./Button";
+import Button from "./button";
 import GlassCard from "./GlassCard";
 import ImageWithFallback from "./ImageWithFallback";
 import Reveal from "./Reveal";

@@ -1,7 +1,7 @@
 import { ArrowRight, Download, MapPin } from "lucide-react";
 import { CV_URL, PROFILE } from "../data/siteData";
-import Button from "./Button";
-import ScrollIndicator from "./ScrollIndicator";
+import Button from "./button";
+import ScrollIndicator from "./scrollIndicator";
 import SocialLinks from "./SocialLinks";
 import Terminal from "./Terminal";
 

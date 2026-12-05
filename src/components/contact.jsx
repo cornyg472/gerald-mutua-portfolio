@@ -1,6 +1,6 @@
 import { ArrowUpRight, Mail, MapPin, MessageCircle, User } from "lucide-react";
-import { CONTACT_ITEMS } from "../data/contactData";
-import ContactForm from "./ContactForm";
+import { CONTACT_ITEMS } from "../data/contactdata";
+import ContactForm from "./contactform";
 import GlassCard from "./GlassCard";
 import { GitHubIcon, LinkedInIcon } from "./icons";
 import Reveal from "./Reveal";
