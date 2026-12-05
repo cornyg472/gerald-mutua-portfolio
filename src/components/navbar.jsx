@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Download, Menu, X } from "lucide-react";
 import { CV_URL, NAV_LINKS, PROFILE } from "../data/siteData";
-import Button from "./Button";
+import Button from "./button";
 
 const SECTION_IDS = NAV_LINKS.map((link) => link.id);
 

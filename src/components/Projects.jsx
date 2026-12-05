@@ -4,7 +4,7 @@ import { PROJECTS } from "../data/projectsData";
 import { SOCIAL_LINKS } from "../data/siteData";
 import GlassCard from "./GlassCard";
 import { GitHubIcon } from "./icons";
-import ProjectCard from "./ProjectCard";
+import ProjectCard from "./projectcard";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 

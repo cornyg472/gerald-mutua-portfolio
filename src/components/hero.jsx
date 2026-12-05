@@ -1,9 +1,9 @@
 import { ArrowRight, Download, MapPin } from "lucide-react";
 import { CV_URL, PROFILE } from "../data/siteData";
 import Button from "./button";
-import ScrollIndicator from "./scrollIndicator";
-import SocialLinks from "./SocialLinks";
-import Terminal from "./Terminal";
+import ScrollIndicator from "./scrollindicator";
+import SocialLinks from "./sociallinks";
+import Terminal from "./terminal";
 
 export default function Hero() {
   return (
