@@ -1,8 +1,8 @@
 import { useRef, useState } from "react";
 import { Check, Mail, Send, X } from "lucide-react";
-import { CONTACT_EMAIL } from "../data/contactData";
-import { isContactFormConfigured, sendMessage } from "../services/sendMessage";
-import FormField from "./FormField";
+import { CONTACT_EMAIL } from "../data/contactdata";
+import { isContactFormConfigured, sendMessage } from "../services/sendmessage";
+import FormField from "./formfield";
 
 const INITIAL_VALUES = { name: "", email: "", subject: "", message: "" };
 const IDLE = { state: "idle", message: "" };

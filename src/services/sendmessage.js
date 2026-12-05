@@ -1,4 +1,4 @@
-import { CONTACT_FORM_ENDPOINT } from "../data/contactData";
+import { CONTACT_FORM_ENDPOINT } from "../data/contactdata";
 
 export const isContactFormConfigured = Boolean(CONTACT_FORM_ENDPOINT);
 
