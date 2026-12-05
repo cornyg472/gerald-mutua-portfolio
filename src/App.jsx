@@ -1,8 +1,8 @@
 import About from "./components/About";
-import Contact from "./components/Contact";
+import Contact from "./components/contact";
 import GridBackground from "./components/GridBackground";
-import Hero from "./components/Hero";
-import Navbar from "./components/Navbar";
+import Hero from "./components/hero";
+import Navbar from "./components/navbar";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import { PROFILE } from "./data/siteData";
