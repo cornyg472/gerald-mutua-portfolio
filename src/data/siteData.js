@@ -13,7 +13,7 @@ export const PROFILE = {
 
 // Put your CV PDF in the /public folder with exactly this file name,
 // or change the path below to match your file.
-export const CV_URL = "/Gerald_Mutua_CV.pdf";
+export const CV_URL = "/Gerald_Mutua.pdf";
 
 export const NAV_LINKS = [
   { id: "home", label: "Home", href: "#home" },
