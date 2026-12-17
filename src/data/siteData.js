@@ -37,7 +37,7 @@ export const SOCIAL_LINKS = [
 export const ABOUT = {
   heading: "About Me",
   bio: [
-    "I’m Gerald Mutua, a final-year ICT student at Kabete National Polytechnic in Kenya. I’m drawn to the way technology can solve real problems, and especially to the security side of it: understanding how systems work so I can help make them harder to break.",
+    "I'm Gerald Mutua, an ICT professional who recently completed a Diploma in ICT at Kabete National Polytechnic in Kenya.. I’m drawn to the way technology can solve real problems, and especially to the security side of it: understanding how systems work so I can help make them harder to break.",
     "My main focus is cybersecurity and web application security. I enjoy learning how web applications are built, how they can be tested, and how common weaknesses can be prevented. That curiosity pairs naturally with web development, where I build modern, responsive interfaces with React and Tailwind CSS.",
     "Beyond that, I’m interested in networking and IT support, the practical, hands-on work of keeping systems connected, running and usable. I’m looking for opportunities to apply what I’ve learned, keep growing, and contribute to real projects.",
   ],
@@ -45,7 +45,7 @@ export const ABOUT = {
 
 export const EDUCATION = {
   institution: "Kabete National Polytechnic",
-  status: "Final-year ICT student",
+  status: "Open to internships and entry-level opportunities",
   country: "Kenya",
   summary:
     "Studying Information and Communication Technology with a growing focus on cybersecurity, web development, networking and IT support.",
